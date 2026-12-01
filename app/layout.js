@@ -6,6 +6,7 @@ import Script from "next/script";
 
 import CTA from "@/components/home/CTA";
 import Navbar from "@/components/home/navbar/Navbar";
+import Doc2DoodlePopup from "@/components/Doc2DoodlePopup";
 
 const lexendDeca = Lexend_Deca({
   subsets: ["latin"],
@@ -109,6 +110,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         <main className="flex-1 relative">{children}</main>
         <CTA />
+        <Doc2DoodlePopup />
       </body>
 
       <Script src="https://scripts.simpleanalyticscdn.com/latest.js" />
